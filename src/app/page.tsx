@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import { HeroPlate } from '@/components/HeroPlate';
 import { Plate } from '@/components/Plate';
 import { TrainingLoop } from '@/components/TrainingLoop';
 import { contactHref, site } from '@/site.config';
@@ -13,7 +12,10 @@ export default function Home() {
           <p>We build reinforcement learning environments around your workflows, define success with your experts, and train <span className="whole">open-weight</span> models to that standard. You run the result on infrastructure you control.</p>
           <p className="actions"><a className="button" href={contactHref}>Talk to us</a>{site.showPhilosophy && <Link className="link" href="/philosophy/">Our philosophy</Link>}</p>
         </div>
-        <HeroPlate />
+        <figure className="plate">
+          <Plate name="convergence" lively label="Engraved drawing of eleven ruled surfaces, each made of straight hairlines. They gather from the left, pass through one off-centre point, and open to the right in a new arrangement." />
+          <figcaption>Fig. 1. Convergence <span>Eleven surfaces share one point.</span></figcaption>
+        </figure>
       </section>
 
       <section className="split" aria-labelledby="knowledge-title">

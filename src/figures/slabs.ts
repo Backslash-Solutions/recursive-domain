@@ -53,7 +53,7 @@ function sheets(f: SlabSpec['form'], n: number): Sheet[] {
   });
 }
 
-/** Returns one drawing step per surface, so the work can be spread over several frames. */
+/** Prepares a figure, and returns a function that draws it from a slightly turned viewpoint, surface by surface. */
 export function slabSteps(spec: SlabSpec, css: number) {
   const all = sheets(spec.form, spec.lines(css)), last = all.length - 1, { view, ink } = spec;
 
@@ -80,8 +80,8 @@ export function slabSteps(spec: SlabSpec, css: number) {
     return Math.abs((P[b][0] - P[a][0]) * dy - (P[b][1] - P[a][1]) * dx) / l / (b - a);
   };
 
-  return (g: CanvasRenderingContext2D, drift: number) => {
-    const cam = camera(0.022 * Math.sin(drift), 0.012 * Math.sin(drift * 2));
+  return (g: CanvasRenderingContext2D, yaw: number, pitch: number) => {
+    const cam = camera(yaw, pitch);
     const rule = (p: Vec, q: Vec, wp: number, wq: number) => {
       const dx = q[0] - p[0], dy = q[1] - p[1], l = Math.hypot(dx, dy) || 1, nx = -dy / l, ny = dx / l;
       g.beginPath();

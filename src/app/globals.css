@@ -54,9 +54,6 @@ h1{font-size:clamp(3.5rem,min(5.5vw,10svh),6.75rem);line-height:1.02;letter-spac
 @media (min-width:1600px){.lede{font-size:1.1875rem;max-width:31rem}}
 .plate{grid-area:1/2/3/3}
 .plate figcaption{display:flex;justify-content:space-between;gap:24px}
-.plate button{font:inherit;color:var(--red);background:none;border:0;border-radius:0;padding:13px 0;margin:-13px 0;min-width:48px;text-align:right;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.3em}
-.plate button:hover{color:var(--ink)}
-@media (prefers-reduced-motion:reduce){.plate button{display:none}}
 @media (max-width:1179px),(max-height:739px){.plate figcaption span{display:none}}
 
 /* a heading on the left, plain text on the right */
