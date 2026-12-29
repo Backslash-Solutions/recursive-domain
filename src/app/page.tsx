@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { Fades } from '@/components/Fades';
 import { Plate } from '@/components/Plate';
 import { TrainingLoop } from '@/components/TrainingLoop';
 import { contactHref, site } from '@/site.config';
@@ -6,7 +7,8 @@ import { contactHref, site } from '@/site.config';
 export default function Home() {
   return (
     <main id="main" tabIndex={-1}>
-      <section className="hero" aria-labelledby="title">
+      <Fades />
+      <section data-page className="hero" aria-labelledby="title">
         <h1 id="title"><span>Expertise belongs </span><span>to those who </span><span>earned it.</span></h1>
         <div className="lede">
           <p>We build reinforcement learning environments around your workflows, define success with your experts, and train <span className="whole">open-weight</span> models to that standard. You run the result on infrastructure you control.</p>
@@ -18,7 +20,7 @@ export default function Home() {
         </figure>
       </section>
 
-      <section className="split" aria-labelledby="knowledge-title">
+      <section data-page className="split" aria-labelledby="knowledge-title">
         <h2 id="knowledge-title">The most valuable knowledge is already inside your organization.</h2>
         <div className="prose">
           <p>It lives in the decisions your experts make, the exceptions they recognize, and the processes they have spent years refining.</p>
@@ -28,6 +30,7 @@ export default function Home() {
       </section>
 
       <section className="approach" id="approach" aria-labelledby="approach-title">
+        <div data-page className="steps">
         <h2 id="approach-title"><span>How expertise </span><span>becomes intelligence.</span></h2>
         <ol>
           <li>
@@ -46,10 +49,11 @@ export default function Home() {
             <p>Run the model on your own servers or in a private cloud you control. We measure it on held-out tasks, and new feedback goes back into the environment as your work changes.</p>
           </li>
         </ol>
+        </div>
         <TrainingLoop />
       </section>
 
-      <section className="independence" aria-labelledby="independence-title">
+      <section data-page className="independence" aria-labelledby="independence-title">
         <div className="split">
           <h2 id="independence-title">Intelligence is too important to centralize.</h2>
           <div className="prose">
@@ -66,7 +70,7 @@ export default function Home() {
         {site.showPhilosophy && <p><Link className="link" href="/philosophy/">Read our philosophy</Link></p>}
       </section>
 
-      <section className="contact" id="contact" tabIndex={-1} aria-labelledby="contact-title">
+      <section data-page className="contact" id="contact" tabIndex={-1} aria-labelledby="contact-title">
         <h2 id="contact-title">Build intelligence you can keep.</h2>
         <div className="prose">
           <p>We want to work with organizations whose most valuable problems call for deep expertise. Tell us about the work only your people can judge.</p>

@@ -64,7 +64,8 @@ main>.split{margin:clamp(28px,3.4svh,44px) var(--margin) 0;padding-top:clamp(20p
 .prose p+p{margin-top:1em}
 
 /* approach: one band, three states, growing as it is worked */
-.approach{margin:var(--between) var(--margin) 0;display:grid;grid-template-columns:var(--cols);column-gap:var(--gap)}
+.approach{margin:var(--between) var(--margin) 0}
+.steps{display:grid;grid-template-columns:var(--cols);column-gap:var(--gap)}
 .approach h2{grid-area:1/1/2/3;z-index:1;align-self:start}
 .approach ol{grid-area:1/1/2/4;display:grid;grid-template-columns:subgrid;grid-template-rows:auto auto auto}
 .approach li{display:grid;grid-row:1/4;grid-template-rows:subgrid;align-items:start}
@@ -73,7 +74,7 @@ main>.split{margin:clamp(28px,3.4svh,44px) var(--margin) 0;padding-top:clamp(20p
 .approach li p{margin-top:12px;max-width:26rem;font-size:1.0625rem}
 
 /* the training loop */
-.loop{grid-column:1/4;margin-top:clamp(88px,9vw,144px)}
+.loop{margin-top:clamp(88px,9vw,144px)}
 .loop svg{display:block;width:100%;height:auto;overflow:visible}
 .loop .loop-tall,.loop-note{display:none}
 .loop-note strong{font-family:var(--serif);font-weight:400;font-size:1.375rem;color:var(--ink)}
@@ -122,7 +123,7 @@ main>.split{margin:clamp(28px,3.4svh,44px) var(--margin) 0;padding-top:clamp(20p
   .split>:first-child,.contact>:first-child,.independence dt{grid-column:auto}
   .prose{padding-top:28px;max-width:36rem}
   .independence dd{margin-top:6px}
-  .approach{display:block}
+  .steps{display:block}
   .approach ol{display:block}
   .approach li{display:grid;grid-template-columns:minmax(0,62%) minmax(0,1fr);column-gap:32px;margin-top:64px;grid-template-rows:auto 1fr}
   .approach li figure{grid-row:1/3}
@@ -163,3 +164,4 @@ main>.split{margin:clamp(28px,3.4svh,44px) var(--margin) 0;padding-top:clamp(20p
   .essay>p{font-size:1.1875rem}
   .essay h2{font-size:1.625rem}
 }
+@media print{[data-page]{opacity:1!important}}

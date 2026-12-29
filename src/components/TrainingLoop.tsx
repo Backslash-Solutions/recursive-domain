@@ -29,7 +29,7 @@ const text = {
 export function TrainingLoop() {
   const desc = 'The model acts inside the environment and sees what happens. The finished attempt goes to an evaluation written with your experts, which gives it a reward. The reward drives an update to the model’s weights, and the improved model tries again. Separately, the model is measured on held-out tasks before it is deployed.';
   return (
-    <figure className="loop">
+    <figure data-page className="loop">
       <svg viewBox="0 0 1240 452" className="loop-wide" role="img" aria-label={desc}>
         <Node x={210} y={1} w={250} h={118} {...text.env} />
         <Node x={690} y={1} w={250} h={118} {...text.model} />
