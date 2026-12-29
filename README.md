@@ -7,3 +7,5 @@ The site for recursivedomain.com. Next.js, exported as plain files.
 - Page text: `src/app/page.tsx`. Styles: `src/app/globals.css`. Figures: `src/figures/`.
 - The philosophy page is a hidden placeholder. The settings file says how to turn it on.
 - Use the logo in `public/RD-White.svg` exactly as it is. The twist in the "s" is intentional.
+
+Every push to `main` publishes the site at recursivedomain.com.
